@@ -19,15 +19,17 @@
 <body>
   <header class="top"><h1 id="biz"></h1><button type="button" id="lang">العربية</button></header>
   <main>
-    <section class="card"><h2 data-t="s1"></h2><div class="svc" id="svc"></div></section>
+    <p class="info"><span id="status" class="status"></span><span id="addr" hidden> · <span id="addrText"></span></span> <a id="mapLink" target="_blank" rel="noopener" data-t="map" hidden></a></p>
+    <section class="card"><h2 data-t="s1"></h2><div class="svc" id="svc"></div><p class="muted" id="total"></p></section>
     <section class="card"><h2 data-t="s2"></h2><div class="chips" id="days"></div><h3 data-t="s3"></h3><div class="chips" id="times"></div><p class="muted" id="none" hidden data-t="none"></p></section>
     <section class="card">
       <h2 data-t="s4"></h2>
       <label class="field"><span data-t="name"></span><input id="name" autocomplete="name"></label>
       <label class="field"><span data-t="phone"></span><input id="phone" autocomplete="tel" inputmode="tel"></label>
+      <label class="field" id="staffWrap" hidden><span data-t="staff"></span><select id="staff"></select></label>
       <label class="field"><span data-t="notes"></span><input id="notes"></label>
       <p id="summary" class="note"></p>
-      <div class="actions"><a id="send" class="primary wa" target="_blank" rel="noopener" data-t="send"></a><a id="mail" class="primary" hidden data-t="mail"></a></div>
+      <div class="actions"><a id="send" class="primary wa" target="_blank" rel="noopener" data-t="send"></a><a id="mail" class="primary" hidden data-t="mail"></a><button type="button" id="ics" hidden data-t="ics"></button></div>
       <p class="muted" data-t="confirm"></p>
     </section>
   </main>
