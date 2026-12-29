@@ -32,7 +32,7 @@ test('days and message', () => {
   assert.equal(d.length, 5);
   assert.equal(d[0], '2027-01-02');
   const msg = S.message(cfg, { service: cfg.services[0], date: '2027-01-03', time: '09:00', name: 'Sara' }, 'en');
-  assert.match(msg, /Service: Haircut and styling \(60 min, OMR 8\)/);
+  assert.match(msg, /Service: Haircut and styling \(60 min, RO 8\)/);
   assert.match(S.message(cfg, { service: cfg.services[1], date: 'x', time: 'y', name: 'A' }, 'ar'), /حناء/);
 });
 

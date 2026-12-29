@@ -6,7 +6,7 @@ window.BOOKING = {
   address: 'Sample Street, Sohar',
   mapUrl: '',
   staff: ['Any', 'Noor', 'Huda'],
-  currency: 'OMR',
+  currency: 'RO',
   slotStepMinutes: 30,
   leadMinutes: 60,
   daysAhead: 14,
